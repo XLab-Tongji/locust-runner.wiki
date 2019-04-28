@@ -18,7 +18,7 @@ Welcome to the LoucstRunner wiki!
 
 * [Prometheus Learning Doc][7]
 * [Kubernetes Learning Doc][8]
-* 
+* [Prometheus Alertmanager Learing Doc][8]
 
 
 
@@ -30,7 +30,7 @@ Welcome to the LoucstRunner wiki!
 [6]:https://github.com/XLab-Tongji/LoucstRunner/wiki/Detailed-Design
 [7]:https://github.com/XLab-Tongji/LoucstRunner/wiki/Prometheus-Learning-Doc
 [8]:https://github.com/XLab-Tongji/LoucstRunner/wiki/Kubernetes-Learning-Doc
-
+[9]:https://github.com/XLab-Tongji/locust-prom-docker-compose/wiki/Prometheus-Alertmanager-Learing-Doc
 
 
 
